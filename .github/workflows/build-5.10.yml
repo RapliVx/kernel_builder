@@ -286,11 +286,10 @@ jobs:
             ./scripts/config --file "$CONFIG_FILE" \
               -e KSU \
               -e KSU_LSM_SECURITY_HOOKS \
-              -e KSU_FEATURE_SULOG \
               -e KSU_FEATURE_ADBROOT \
               -e KSU_HACK_ARM64_BRANCH_LINK \
               -d KSU_TAMPER_SYSCALL_TABLE \
-              -d KSU_KPROBES_KSUD \
+              -d KSU_DISABLE_32BIT_HOOKS \
               -e KSU_HOSTSREDIRECT \
               -e KSU_ENABLE_FULL_UID_CHECKS \
               -e KSU_THRONE_TRACKER_ALWAYS_THREADED \
